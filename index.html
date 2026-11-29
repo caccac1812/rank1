@@ -116,6 +116,7 @@
   .dialog h2{font-weight:500; font-size:1.5em; margin:0 0 .5em}
   .dialog p{margin:0 0 1em}
   .dialog label{display:block; font-weight:500; margin:18px 0 6px}
+  .dialog .priv{font-size:.85em; margin:0 0 1em} .dialog .priv summary{cursor:pointer; text-decoration:underline; padding:6px 0} .dialog .priv p{margin:.6em 0}
   .dialog input[type=email]{width:100%; font:inherit; font-size:1.15em; padding:16px; border:3px solid var(--ink); border-radius:12px; background:var(--white); color:var(--ink)}
   .dialog .btn{font-size:1.15em}
   .small{font-size:.9em}
@@ -280,7 +281,11 @@
         <label for="email">Din e-mail</label>
         <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="navn@eksempel.dk" required>
         <div class="err" id="err" role="alert"></div>
-        <p class="small">Vi bruger kun din e-mail til at fortælle dig, når Rank kan bestilles. Du kan til enhver tid sige nej tak til flere mails.</p>
+        <p class="small">Ved at trykke på knappen giver du samtykke til, at vi gemmer din e-mail og skriver til dig om Rank. Du kan til enhver tid trække samtykket tilbage ved at skrive til <a href="mailto:rankdesign00@gmail.com">rankdesign00@gmail.com</a>, så sletter vi din e-mail.</p>
+        <details class="small priv"><summary>Sådan passer vi på dine oplysninger</summary>
+          <p>Vi gemmer din e-mail, den farve du kiggede på, og om du brugte mobil eller computer. Vi bruger det kun til at skrive til dig om Rank og til at forstå, hvor stor interessen er. Vi sælger eller deler ikke dine oplysninger. Oplysningerne ligger i et regneark hos Google, som vi bruger til at opsamle data. Vi sletter din e-mail, hvis du beder om det, og senest når vi ikke længere skal bruge den til at kontakte dig om Rank. Du kan altid bede om indsigt i, hvad vi har gemt, ved at skrive til rankdesign00@gmail.com.</p>
+          <p>Vi tæller også besøg og klik på knapper, uden cookies og uden at gemme noget, der kan knyttes til dig.</p>
+        </details>
         <div class="row">
           <button class="btn" type="submit">Ja tak, skriv til mig</button>
           <button class="link-btn" type="button" data-close>Nej tak</button>
